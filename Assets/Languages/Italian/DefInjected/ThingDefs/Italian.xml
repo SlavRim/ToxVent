@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ToxVent.label>sfiato di gas tossico</ToxVent.label>
+	<ToxVent.description>Uno sfiato collegato a bombole di gas liquefatto sotto pressione.\n\nLe bombole devono essere ricaricate di tanto in tanto con combustibile chimico.\n\nQuando è attivo, il gas riempie lentamente la stanza di un composto tossico.\n\nIl gas tossico brucia polmoni e occhi, causando temporanea mancanza di respiro e riduzione della vista.\nUn'esposizione prolungata al gas tossico provoca un accumulo di tossine che può essere letale.</ToxVent.description>
+</LanguageData>

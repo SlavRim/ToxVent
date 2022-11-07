@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ToxVent.label>respiradero de gas tóxico</ToxVent.label>
+	<ToxVent.description>Un respiradero conectado a bombonas de gas licuado a presión.\n\nLas bombonas deben rellenarse con quimiocombustible de vez en cuando.\n\nCuando está activo, el gas llena lentamente la habitación con un compuesto tóxico.\n\nEl gas tóxico quema los pulmones y los ojos, provocando falta de aliento y pérdida de visión temporales.\nUna exposición prolongada al gas tóxico provoca una acumulación de toxinas que puede ser mortal.</ToxVent.description>
+</LanguageData>

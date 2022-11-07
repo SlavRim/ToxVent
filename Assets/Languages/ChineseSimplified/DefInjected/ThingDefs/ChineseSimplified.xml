@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ToxVent.label>毒气通风口</ToxVent.label>
+	<ToxVent.description>连接着加压液化气罐的通风口。\n\n气罐需要不时补充化合燃料。\n\n启动后，有毒化合物会慢慢充满整个房间。\n\n毒气会灼伤肺部和眼睛，造成暂时性的呼吸困难和视力下降。\n持续暴露在毒气中会导致毒素积累，可能致命。</ToxVent.description>
+</LanguageData>

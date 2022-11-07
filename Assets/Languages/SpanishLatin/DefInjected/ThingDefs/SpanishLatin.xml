@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ToxVent.label>ventila de gas tóxico</ToxVent.label>
+	<ToxVent.description>Una ventila conectada a tanques de gas licuado a presión.\n\nLos tanques deben recargarse con quimiocombustible de vez en cuando.\n\nCuando está activa, el gas llena lentamente la habitación con un compuesto tóxico.\n\nEl gas tóxico quema los pulmones y los ojos, causando falta de aire y pérdida de visión temporales.\nLa exposición continua al gas tóxico provoca una acumulación de toxinas que puede ser mortal.</ToxVent.description>
+</LanguageData>

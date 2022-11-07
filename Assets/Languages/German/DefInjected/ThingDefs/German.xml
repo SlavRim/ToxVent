@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ToxVent.label>Giftgasventil</ToxVent.label>
+	<ToxVent.description>Ein Lüftungsauslass, der mit Druckbehältern voller Flüssiggas verbunden ist.\n\nDie Behälter müssen von Zeit zu Zeit mit Chemotreibstoff nachgefüllt werden.\n\nIm Betrieb füllt sich der Raum langsam mit einer giftigen Verbindung.\n\nGiftgas verätzt Lunge und Augen und verursacht vorübergehende Atemnot und Sehstörungen.\nAnhaltender Kontakt mit Giftgas führt zu einer Vergiftung, die tödlich sein kann.</ToxVent.description>
+</LanguageData>

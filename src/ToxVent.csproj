@@ -1,0 +1,9 @@
+<Project Sdk="SlavRim.ModSdk">
+
+	<PropertyGroup>
+		<ModName>ToxVent</ModName>
+		<RootNamespace>ToxVent</RootNamespace>
+		<PackageId>Sl4vP0weR.ToxVent</PackageId>
+	</PropertyGroup>
+
+</Project>

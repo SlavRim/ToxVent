@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<ToxVent.label>毒ガス通気口</ToxVent.label>
+	<ToxVent.description>液化ガスの加圧ボンベにつながった通気口。\n\nボンベには定期的に化学燃料を補充する必要がある。\n\n作動中は、有毒な化合物のガスがゆっくりと部屋に充満していく。\n\n毒ガスは肺と目を焼き、一時的な息切れと視力の低下を引き起こす。\n毒ガスに長時間さらされると毒素が蓄積し、死に至ることもある。</ToxVent.description>
+</LanguageData>

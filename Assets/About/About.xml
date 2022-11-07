@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Tox Vent</name>
+	<author>Sl4vP0weR</author>
+	<packageId>Sl4vP0weR.ToxVent</packageId>
+	<url>https://github.com/SlavRim/ToxVent</url>
+	<supportedVersions>
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<description><![CDATA[A vent that produces toxic gas.
+
+• Connected to canisters of pressurized liquid gas that must be refilled with chemfuel from time to time.
+• When switched on, it slowly fills the room in front of it with tox gas.
+• Requires the <b>Tox gas</b> research (Biotech).
+
+<b>Links</b>
+• Source code (https://github.com/SlavRim/ToxVent)]]></description>
+</ModMetaData>
